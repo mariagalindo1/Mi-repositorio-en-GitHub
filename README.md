@@ -5,3 +5,4 @@ Mi nombre es Maria Jose Galindo y soy estudiante de ultimo semestre de estadisti
 
 Ahora trabajando en clase, voy a hacer uso de la sentencia "PULL"
 
+Estoy corrigiendo los errores en clase
